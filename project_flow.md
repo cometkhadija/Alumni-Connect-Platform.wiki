@@ -82,3 +82,25 @@
   - Create/approve events  
 
 ---
+## 6. Assets Needed  
+- *Images:*  
+  - Landing page banner  
+  - Profile pictures (avatars)  
+  - Icons: Messaging, Events, Jobs, Networking, Logout  
+  - Admin dashboard icons  
+
+- *Sounds (optional):*  
+  - Notification chime for new messages  
+  - Button click sound  
+
+---
+
+✅ *Submission Checklist for Each Member (4 Members):*  
+- Member 1 → Overview & Team Details  
+- Member 2 → Project Flow & Diagram  
+- Member 3 → User Interface (UI)  
+- Member 4 → Usage & Assets  
+- Each member takes:  
+  - Screenshot of their section in the wiki  
+  - Screenshot of wiki history showing their edits  
+  - Submit with GitHub Wiki link
