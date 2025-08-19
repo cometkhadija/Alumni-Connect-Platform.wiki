@@ -32,3 +32,26 @@
   (Upload your diagram image into the wiki repo and reference it here)  
 
 ---
+
+## 4. User Interface (UI)  
+- *Landing Page:*  
+  - Visuals: Banner image, Welcome text, Login & Register buttons  
+  - Audio: None  
+
+- *Login/Register Screen:*  
+  - Visuals: Email/Password fields, Role selection (Student/Alumni), Login button  
+  - Audio: Optional button click sound  
+
+- *Dashboard:*  
+  - Visuals: Sidebar navigation (Profile, Networking, Jobs, Events, Messages)  
+  - Audio: Notification sound when a new message arrives  
+
+- *Messaging Screen:*  
+  - Visuals: Chat window with message bubbles, input field, send button  
+  - Audio: Notification chime for new messages  
+
+- *Admin Panel:*  
+  - Visuals: Tables for user management, Approve/Reject alumni buttons, Event management panel  
+  - Audio: None  
+
+---
