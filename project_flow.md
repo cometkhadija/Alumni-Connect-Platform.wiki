@@ -55,3 +55,30 @@
   - Audio: None  
 
 ---
+## 5. Usage / Mechanics  
+- *User Registration:*  
+  - Alumni register → pending approval by Admin  
+  - Students register → auto-approved  
+
+- *Login:*  
+  - Correct credentials → dashboard loads  
+  - Wrong credentials → error popup  
+
+- *Profile Management:*  
+  - Alumni: Add education, career details, achievements  
+  - Students: Add academic details, career interests  
+
+- *Networking:*  
+  - Students can send requests to alumni  
+  - Alumni can accept/decline requests  
+
+- *Messaging:*  
+  - Real-time chat between students and alumni  
+  - Notifications on new message  
+
+- *Admin Functions:*  
+  - Approve alumni registrations  
+  - Manage users and content  
+  - Create/approve events  
+
+---
