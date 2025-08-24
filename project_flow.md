@@ -33,26 +33,42 @@
 
 ---
 
-## 4. User Interface (UI)  
-- *Landing Page:*  
-  - Visuals: Banner image, Welcome text, Login & Register buttons  
-  - Audio: None  
+## 4. User Interface (UI)
 
-- *Login/Register Screen:*  
-  - Visuals: Email/Password fields, Role selection (Student/Alumni), Login button  
-  - Audio: Optional button click sound  
+### Landing Page
+- **Visuals:** Banner image, Welcome text, Login & Register buttons
+- **Navigation:** Login → Dashboard, Register → Registration Form
+- **Audio/Effects:** None
 
-- *Dashboard:*  
-  - Visuals: Sidebar navigation (Profile, Networking, Jobs, Events, Messages)  
-  - Audio: Notification sound when a new message arrives  
+### Login/Register Screen
+- **Visuals:** Email/Password fields, Role selection (Student/Alumni), Login/Register button
+- **Navigation:** Correct credentials → Dashboard, Wrong credentials → Error popup
+- **Audio/Effects:** Optional button click sound
 
-- *Messaging Screen:*  
-  - Visuals: Chat window with message bubbles, input field, send button  
-  - Audio: Notification chime for new messages  
+### Dashboard (Role-based)
+- **Sidebar:** Profile | Networking | Events | Jobs | Messages | Logout
+- **Main Content:** Welcome message, Quick links
+- **Notes:** Content depends on user role (Student/Alumni/Admin)
 
-- *Admin Panel:*  
-  - Visuals: Tables for user management, Approve/Reject alumni buttons, Event management panel  
-  - Audio: None  
+### Profile Management
+- **Alumni:** Update education, work experience, skills
+- **Student:** Update academic details, career interests
+
+### Networking/Connections
+- **Visuals:** Search box, list of users, Connect button
+- **Navigation:** Send request → Pending/Accepted
+- **Notes:** Only role-appropriate connections
+
+### Messaging
+- **Visuals:** Chat window, message bubbles, input box
+- **Navigation:** Send/receive messages
+- **Audio/Effects:** Notification sound for new messages
+
+### Admin Panel
+- **Visuals:** Tables for user management, Approve/Reject buttons, Event management
+- **Navigation:** Approve alumni, manage events, view reports
+- **Audio/Effects:** None
+
 
 ---
 ## 5. Usage / Mechanics  
