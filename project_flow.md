@@ -2,10 +2,10 @@
 
 ## 1. Team and Title Details  
 - *Team Members:*  
-  - Sayeda Khadija Rahman – Overview & Team Details  
-  - Fouzia Afrin Jui – Project Flow & Diagram  
-  - Tamanna Sadik  – User Interface (UI)  
-  - Tasnova Iffat nova – Usage & Assets  
+  - Sayeda Khadija Rahman – Overview & Project Flow (373)
+  - Fouzia Afrin Jui –  User Interface (UI) (2117)
+  - Tamanna Sadik  – Usage (358)
+  - Tasnova Iffat nova – Assets (2211) 
 - *Project Title:* Alumni Connect Platform  
 
 ---
@@ -95,12 +95,8 @@
 
 ---
 
-✅ *Submission Checklist for Each Member (4 Members):*  
-- Member 1 → Overview & Team Details  
-- Member 2 → Project Flow & Diagram  
-- Member 3 → User Interface (UI)  
-- Member 4 → Usage & Assets  
-- Each member takes:  
-  - Screenshot of their section in the wiki  
-  - Screenshot of wiki history showing their edits  
-  - Submit with GitHub Wiki link
+ *Submission Checklist for Each Member (4 Members):*  
+  - Sayeda Khadija Rahman – Overview & Project Flow  
+  - Fouzia Afrin Jui –  User Interface (UI) 
+  - Tamanna Sadik  – Usage 
+  - Tasnova Iffat nova – Assets  
