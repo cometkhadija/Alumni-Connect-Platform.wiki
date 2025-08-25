@@ -71,33 +71,74 @@
 
 
 ---
-## 5. Usage / Mechanics  
-- *User Registration:*  
-  - Alumni register → pending approval by Admin  
-  - Students register → auto-approved  
+## 5. Usage / Mechanics
 
-- *Login:*  
-  - Correct credentials → dashboard loads  
-  - Wrong credentials → error popup  
-
-- *Profile Management:*  
-  - Alumni: Add education, career details, achievements  
-  - Students: Add academic details, career interests  
-
-- *Networking:*  
-  - Students can send requests to alumni  
-  - Alumni can accept/decline requests  
-
-- *Messaging:*  
-  - Real-time chat between students and alumni  
-  - Notifications on new message  
-
-- *Admin Functions:*  
-  - Approve alumni registrations  
-  - Manage users and content  
-  - Create/approve events  
+The Alumni Connect Platform is designed for three types of users: *Alumni, **Student, and **Admin*.  
+The system ensures smooth navigation and role-specific actions.
 
 ---
+
+###  Alumni Usage
+1. *Register / Login*
+   - Alumni sign up → pending approval by Admin.
+   - Login with approved credentials → access Alumni Dashboard.
+2. *Profile Management*
+   - Add education, work experience, skills, achievements.
+   - Update personal information.
+3. *Networking*
+   - Search for students or fellow alumni.
+   - Send connection requests → recipient can accept/decline.
+4. *Messaging*
+   - Real-time chat with students or alumni.
+   - Notifications on receiving new messages.
+5. *Events / Jobs*
+   - View upcoming events.
+   - Post job opportunities or mentorship offers.
+
+---
+
+###  Student Usage
+1. *Register / Login*
+   - Students register → auto-approved.
+   - Login with credentials → access Student Dashboard.
+2. *Profile Management*
+   - Add academic details and career interests.
+   - Update personal information.
+3. *Networking / Mentorship*
+   - Search for alumni mentors.
+   - Send mentorship requests.
+4. *Messaging*
+   - Communicate with alumni via chat.
+   - Receive notifications for new messages.
+5. *Events / Jobs*
+   - Join events created by alumni or Admin.
+   - Explore jobs posted by alumni or companies.
+
+---
+
+###  Admin Usage
+1. *Login*
+   - Access Admin Dashboard with credentials.
+2. *User Management*
+   - Approve or reject Alumni registrations.
+   - Update student or alumni records.
+3. *Content Oversight*
+   - Review job posts and event listings.
+   - Manage announcements and notifications.
+4. *Event Management*
+   - Create and approve events for students and alumni.
+5. *Monitoring*
+   - Track platform activity: user connections, messages, and engagement metrics.
+
+---
+
+###  Typical User Flow
+1. *New user registers* → Admin approval (if Alumni) → Login.
+2. *Dashboard loads* with role-specific features.
+3. *User interacts* with platform: Networking, Messaging, Events, Jobs.
+4. *Logout* → Return to Landing Page.
+---
+
 ## 6. Assets Needed  
 - *Images:*  
   - Landing page banner  
