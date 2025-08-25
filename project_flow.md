@@ -23,13 +23,8 @@
 ## 3. Project Flow Screens and Flow  
 - *Screen Flow (Text Representation):*  
 
-
-
-
-
-- *Flow Diagram (Image Placeholder):*  
-  ![Flow Diagram](flow_diagram.png)  
-  (Upload your diagram image into the wiki repo and reference it here)  
+- *Flow Diagram:*  
+  ![Flow Diagram](https://raw.githubusercontent.com/cometkhadija/Alumni-Connect-Platform/main/images/flow.png)
 
 ---
 
@@ -71,19 +66,18 @@
 
 ![Login Screenshot](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/login.jpeg "Login Preview")
 
-
 ![Alumni Dashboard Screenshot](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/admin_dash.jpeg "Dashboard Preview")
 
-
 ---
+
 ## 5. Usage / Mechanics
 
-The Alumni Connect Platform is designed for three types of users: *Alumni, **Student, and **Admin*.  
+The Alumni Connect Platform is designed for three types of users: *Alumni, Student, and Admin*.  
 The system ensures smooth navigation and role-specific actions.
 
 ---
 
-###  Alumni Usage
+### Alumni Usage
 1. *Register / Login*
    - Alumni sign up → pending approval by Admin.
    - Login with approved credentials → access Alumni Dashboard.
@@ -102,7 +96,7 @@ The system ensures smooth navigation and role-specific actions.
 
 ---
 
-###  Student Usage
+### Student Usage
 1. *Register / Login*
    - Students register → auto-approved.
    - Login with credentials → access Student Dashboard.
@@ -121,7 +115,7 @@ The system ensures smooth navigation and role-specific actions.
 
 ---
 
-###  Admin Usage
+### Admin Usage
 1. *Login*
    - Access Admin Dashboard with credentials.
 2. *User Management*
@@ -137,11 +131,12 @@ The system ensures smooth navigation and role-specific actions.
 
 ---
 
-###  Typical User Flow
+### Typical User Flow
 1. *New user registers* → Admin approval (if Alumni) → Login.
 2. *Dashboard loads* with role-specific features.
 3. *User interacts* with platform: Networking, Messaging, Events, Jobs.
 4. *Logout* → Return to Landing Page.
+
 ---
 
 ## 6. Assets Needed  
@@ -149,14 +144,12 @@ The system ensures smooth navigation and role-specific actions.
   - Logo
     ![Logo](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/logo.png "Logo")
   - Profile pictures (avatars)
-  ![Alumni Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/graduate-avatar.png "Alumni Avatar")
-  ![Student Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/Student_avatar.png "Student Avatar")
-  ![Admin Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/admin_avatar.png "Admin Avatar")
+    ![Alumni Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/graduate-avatar.png "Alumni Avatar")
+    ![Student Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/Student_avatar.png "Student Avatar")
+    ![Admin Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/admin_avatar.png "Admin Avatar")
 
-  
-
- *Submission Checklist for Each Member (4 Members):*  
-  - Sayeda Khadija Rahman – Overview & Project Flow  
-  - Fouzia Afrin Jui –  User Interface (UI) 
-  - Tamanna Sadik  – Usage 
-  - Tasnova Effat nova – Assets  
+*Submission Checklist for Each Member (4 Members):*  
+- Sayeda Khadija Rahman – Overview & Project Flow  
+- Fouzia Afrin Jui –  User Interface (UI) 
+- Tamanna Sadik  – Usage 
+- Tasnova Effat nova – Assets  
