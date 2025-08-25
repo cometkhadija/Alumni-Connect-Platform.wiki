@@ -146,16 +146,14 @@ The system ensures smooth navigation and role-specific actions.
 
 ## 6. Assets Needed  
 - *Images:*  
-  - Landing page banner  
-  - Profile pictures (avatars)  
-  - Icons: Messaging, Events, Jobs, Networking, Logout  
-  - Admin dashboard icons  
+  - Logo
+    ![Logo](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/logo.png "Logo")
+  - Profile pictures (avatars)
+  ![Alumni Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/graduate-avatar.png "Alumni Avatar")
+  ![Student Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/Student_avatar.png "Student Avatar")
+  ![Admin Avatar](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/admin_avatar.png "Admin Avatar")
 
-- *Sounds (optional):*  
-  - Notification chime for new messages  
-  - Button click sound  
-
----
+  
 
  *Submission Checklist for Each Member (4 Members):*  
   - Sayeda Khadija Rahman – Overview & Project Flow  
