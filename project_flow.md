@@ -72,7 +72,7 @@
 ![Login Screenshot](images\login.jpeg "Login Preview")
 
 
-![Alumni Dashboard Screenshot](images\admin_dash.jpeg "Dashboard Preview")
+![Alumni Dashboard Screenshot](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/admin_dash.jpeg "Dashboard Preview")
 
 
 ---
