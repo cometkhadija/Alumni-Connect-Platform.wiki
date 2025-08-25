@@ -5,7 +5,7 @@
   - Sayeda Khadija Rahman – Overview & Project Flow (373)
   - Fouzia Afrin Jui –  User Interface (UI) (2117)
   - Tamanna Sadik  – Usage (358)
-  - Tasnova Iffat nova – Assets (2211) 
+  - Tasnova Effat nova – Assets (2211) 
 - *Project Title:* Alumni Connect Platform  
 
 ---
@@ -69,7 +69,7 @@
 - **Navigation:** Approve alumni, manage events, view reports
 - **Audio/Effects:** None
 
-![Login Screenshot](images\login.jpeg "Login Preview")
+![Login Screenshot](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/login.jpeg "Login Preview")
 
 
 ![Alumni Dashboard Screenshot](https://github.com/cometkhadija/Alumni-Connect-Platform/blob/main/images/admin_dash.jpeg "Dashboard Preview")
@@ -161,4 +161,4 @@ The system ensures smooth navigation and role-specific actions.
   - Sayeda Khadija Rahman – Overview & Project Flow  
   - Fouzia Afrin Jui –  User Interface (UI) 
   - Tamanna Sadik  – Usage 
-  - Tasnova Iffat nova – Assets  
+  - Tasnova Effat nova – Assets  
