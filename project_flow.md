@@ -69,6 +69,11 @@
 - **Navigation:** Approve alumni, manage events, view reports
 - **Audio/Effects:** None
 
+![Login Screenshot](images\login.jpeg "Login Preview")
+
+
+![Alumni Dashboard Screenshot](images\admin_dash.jpeg "Dashboard Preview")
+
 
 ---
 ## 5. Usage / Mechanics
